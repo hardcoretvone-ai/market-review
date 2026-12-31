@@ -19,6 +19,8 @@ def problems(review: dict) -> list[str]:
         found.append("title: от 1 до 150 знаков")
     if not 3 <= len(review["sections"]) <= 8:
         found.append("sections: от 3 до 8 разделов")
+    if not any(s.get("heading") == "🪙 Крипта за день" for s in review["sections"]):
+        found.append("нет раздела «🪙 Крипта за день»")
     for s in review["sections"]:
         if set(s) != {"heading", "text"} or not s["text"].strip() or not 0 < len(s["heading"]) <= 100:
             found.append(f"раздел оформлен неверно: {s}")
