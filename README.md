@@ -7,3 +7,4 @@
 - `INSTRUCTIONS.md` — как готовится обзор
 - `collect.py` — собирает новости за сутки и цены (`python3 collect.py`)
 - `check.py` — проверяет `review.json` перед публикацией (`python3 check.py`)
+- `pictures/` — картинки к новостям бота, нарисованы для этого проекта
