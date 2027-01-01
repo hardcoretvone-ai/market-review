@@ -24,5 +24,6 @@
  "tech": 2,
  "trade": 2,
  "work": 2,
- "world": 2
+ "world": 2,
+ "version": "2"
 }
